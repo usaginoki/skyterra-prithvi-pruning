@@ -1,0 +1,4 @@
+results/
+*.ckpt
+
+data/
